@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0d1219">
+  <meta name="description" content="Turn English into an ancient Autobot message card. Copy it or save it as a PNG.">
+  <meta property="og:title" content="Cybertron Typewriter">
+  <meta property="og:description" content="Type a message in English and share it in ancient Autobot lettering.">
+  <title>Cybertron Typewriter</title>
+  <link rel="manifest" href="app.webmanifest">
+  <link rel="icon" href="icon-192.png">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <link rel="stylesheet" href="popup.css">
+  <script src="popup.js" defer></script>
+</head>
+<body>
+  <main>
+    <header class="masthead">
+      <span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>
+      <div>
+        <h1>Cybertron Typewriter</h1>
+        <p>Turn English into ancient Autobot lettering.</p>
+      </div>
+    </header>
+    <div class="workspace">
+      <section class="panel editor">
+        <div class="panel-title">
+          <label for="message">Your message</label>
+          <span id="count" aria-hidden="true">0 / 240</span>
+        </div>
+        <textarea id="message" maxlength="240" placeholder="DO YOU READ ME?" spellcheck="false" autocorrect="off" autocapitalize="characters"></textarea>
+        <p class="hint">Letters A–Z use Cybertronian glyphs. Your draft stays in this browser.</p>
+      </section>
+      <section class="panel" aria-labelledby="preview-title">
+        <div class="panel-title"><h2 id="preview-title">Transmission preview</h2></div>
+        <div class="preview">
+          <canvas id="image" aria-label="Your message in ancient Autobot glyphs" role="img" hidden></canvas>
+          <p id="empty">Loading glyphs…</p>
+        </div>
+        <div class="actions">
+          <button id="save" type="button" disabled>Download PNG</button>
+          <button id="copy" type="button" hidden disabled>Copy image</button>
+          <button id="share" type="button" hidden disabled>Share image</button>
+        </div>
+        <p id="status" role="status"></p>
+      </section>
+    </div>
+    <footer>Lettering by Neale Davidson. <a href="OFL.txt">Font license</a></footer>
+  </main>
+</body>
+</html>
