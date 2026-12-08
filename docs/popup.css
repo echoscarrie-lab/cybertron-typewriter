@@ -168,3 +168,54 @@ footer a { color: var(--accent); text-underline-offset: .17em; }
   .workspace { grid-template-columns: minmax(0, 1fr); }
   textarea { min-height: 6rem; }
 }
+
+/* Access gate */
+html.locked main { display: none; }
+
+.gate {
+  display: grid;
+  place-items: center;
+  min-height: 100svh;
+  padding: clamp(1.25rem, 5vw, 3rem) 1rem;
+}
+
+.gate-card {
+  width: min(100%, 26rem);
+  padding: clamp(1.4rem, 4vw, 2.1rem);
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  background: var(--panel);
+  box-shadow: 0 24px 60px -32px #000;
+}
+
+.gate-card .mark { margin-bottom: 1.1rem; }
+.gate-card h1 { font-size: clamp(1.4rem, 4.5vw, 1.9rem); letter-spacing: -.03em; }
+.gate-note { margin: .55rem 0 1.35rem; color: var(--muted); font-size: .94rem; }
+
+.gate-field { display: block; margin-bottom: 1rem; }
+.gate-field span {
+  display: block;
+  margin-bottom: .4rem;
+  color: var(--muted);
+  font-size: .8rem;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+}
+
+.gate-field input {
+  width: 100%;
+  padding: .85rem .9rem;
+  border: 1px solid var(--line);
+  border-radius: .6rem;
+  background: #101721;
+  color: var(--accent);
+  font: 1.05rem/1.4 ui-monospace, SFMono-Regular, Consolas, monospace;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+}
+
+.gate-field input::placeholder { color: #6d7889; letter-spacing: .16em; }
+
+#gate-submit { width: 100%; flex: none; }
+
+#gate-status { min-height: 1.4em; margin: .8rem 0 0; color: #e08a7a; font-size: .9rem; }

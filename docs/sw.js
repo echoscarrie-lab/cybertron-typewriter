@@ -1,9 +1,9 @@
 "use strict";
 
-const cacheName = "cybertron-web-v1";
+const cacheName = "cybertron-web-v2";
 const app = new URL("./", self.location);
 const files = new Set([
-  "./", "index.html", "popup.css", "popup.js", "app.webmanifest",
+  "./", "index.html", "popup.css", "popup.js", "gate.js", "keys.js", "app.webmanifest",
   "Modern Cybertronic.otf", "icon-192.png", "icon-512.png", "OFL.txt",
 ].map(file => new URL(file, app).href));
 
